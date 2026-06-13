@@ -1,0 +1,7 @@
+name: openrouter
+version: 1.0.0
+description: Text-to-image via OpenRouter API (OpenAI compatible)
+author: GIR
+kind: backend
+requires_env:
+  - OPENROUTER_API_KEY
